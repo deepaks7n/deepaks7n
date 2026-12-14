@@ -51,7 +51,7 @@ At M&S (through TCS) I worked on the platform side for five years:
 ![GitHub contribution heatmap](./assets/stats/contribution-heatmap.svg)
 
 <!-- PROFILE-STATS:START -->
-**1,834** contributions in the last year · busiest day **165** (07 Nov 2026) · current streak **1** day · longest streak **12** days
+**1,836** contributions in the last year · busiest day **165** (07 Nov 2026) · current streak **2** days · longest streak **12** days
 <!-- PROFILE-STATS:END -->
 
 ## Contributing To
